@@ -42,9 +42,9 @@ vless://7e544a9d-7667-413b-bbb0-b3bb1aac6d77@104.16.72.2:443?type=ws&e
 vless://838f5273-5d2d-4630-a0f5-9cc8e4aef4d6@172.67.137.11:443?type=ws&e
 vless://88888888-8888-8888-8888-888888888888@188.114.98.0:80?&type=ws&heade
 vless://9cbdc595-1d8d-4443-af07-99149153d025@104.18.37.228:443?type=ws&e
+vless://9cbdc595-1d8d-4443-af07-99149153d025@172.64.150.28:443?type=ws&e
 vless://M@188.114.98.0:80?&type=ws&heade
 vless://N@188.114.98.0:80?type=ws&host=msjsi.azazilvp
 vless://a5712440-3cec-4a1b-82e8-767c54acd83a@104.18.32.47:80?type=ws&e
 vless://c33275fd-a4fa-470d-90e4-55da39d849a8@188.114.98.0:80?type=ws&e
 vless://c8d38c10-8973-46d9-bc60-40e9f791d187@104.21.48.1:443?type=ws&e
-vless://d342d11e-d424-4583-b36e-524ab1f0afa4@104.21.69.44:80?type=ws&e

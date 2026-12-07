@@ -42,6 +42,7 @@ vless://7e544a9d-7667-413b-bbb0-b3bb1aac6d77@104.16.72.2:443?type=ws&e
 vless://838f5273-5d2d-4630-a0f5-9cc8e4aef4d6@172.67.137.11:443?type=ws&e
 vless://88888888-8888-8888-8888-888888888888@188.114.98.0:80?&type=ws&heade
 vless://9cbdc595-1d8d-4443-af07-99149153d025@104.18.37.228:443?type=ws&e
+vless://9cbdc595-1d8d-4443-af07-99149153d025@172.64.150.28:443?type=ws&e
 vless://M@188.114.98.0:80?&type=ws&heade
 vless://N@188.114.98.0:80?type=ws&host=msjsi.azazilvp
 vless://a5712440-3cec-4a1b-82e8-767c54acd83a@104.18.32.47:80?type=ws&e
@@ -97,4 +98,3 @@ vless://004ba5d4-d448-4960-a762-e5190ab415f2@104.26.6.18:443?type=ws&e
 vless://004ba5d4-d448-4960-a762-e5190ab415f2@104.26.7.18:443?type=ws&e
 vless://0062f09d-9579-4722-9bd3-d5438970d54a@104.21.23.95:443?type=ws&e
 vless://00d7256f-6ef2-42ee-8319-d4a49536b918@104.24.186.186:443?type=ws&e
-vless://01842c9c-d03c-4765-a950-5da4b096ee74@104.17.214.22:443?type=ws&e
