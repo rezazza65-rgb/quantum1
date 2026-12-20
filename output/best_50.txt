@@ -35,7 +35,6 @@ vless://a5b22acc-bbec-4f8d-9bb8-e6bb2d973730@chatgpt.com:8443?type=ws&e
 vless://b5e42648-f958-4d88-afab-2cf4e9205f2d@172.64.152.23:8443?type=ws&e
 vless://3058e698-61fd-4d12-95bc-f1fe4c071713@104.17.147.22:443?type=ws&e
 vless://396c904b-4b62-4334-b793-ee25fc0c61cc@162.159.152.4:443?type=ws&e
-vless://44098455-565c-4c45-9f9a-7aaeb350990c@188.114.97.6:80?type=ws&host=zai
 vless://4d91916f-a7fd-419b-8b90-640bb8d1b9f4@188.114.97.1:443?type=ws&e
 vless://63f1ef69-92fd-427a-b3e4-98ffddf81ac6@104.17.147.22:80?&type=ws&heade
 vless://75e1bb74-9989-4bca-9e5b-9d5b831ba00b@104.17.148.22:80?type=ws&e
@@ -48,3 +47,4 @@ vless://9cbdc595-1d8d-4443-af07-99149153d025@172.64.150.28:443?type=ws&e
 vless://M@188.114.98.0:80?&type=ws&heade
 vless://N@188.114.98.0:80?type=ws&host=msjsi.azazilvp
 vless://a5712440-3cec-4a1b-82e8-767c54acd83a@104.18.32.47:80?type=ws&e
+vless://c33275fd-a4fa-470d-90e4-55da39d849a8@188.114.98.0:80?type=ws&e
